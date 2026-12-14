@@ -53,5 +53,6 @@ Manage the Omnissa portfolio of products and automate configuration using APIs.
 - title: Manage and configure Omnissa Connect via REST API
   
   url: /omnissa-connect-apis/
+  image: ../assets/logos/icn_om_api-indigo.png
 
 ::/cards::
