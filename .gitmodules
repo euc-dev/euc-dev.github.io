@@ -58,3 +58,7 @@
 	path = apis/uag-apis
 	url = git@github.com:euc-dev/uag-apis.git
 	branch = main
+[submodule "apis/omnissa-connect-apis"]
+	path = apis/omnissa-connect-apis
+	url = git@github.com:euc-dev/omnissa-connect-apis.git
+	branch = main
